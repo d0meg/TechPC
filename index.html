@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PC Rinkis | Kompiuterių palyginimas</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <a class="brand" href="#virsus">PC<span>Rinkis</span></a>
+        <a class="nav-link" href="#palyginimas">Palyginti modelius</a>
+      </nav>
+      <section id="virsus" class="container hero-content">
+        <p class="eyebrow">IŠMANUS PASIRINKIMAS</p>
+        <h1>Rask kompiuterį, kuris tinka būtent tau.</h1>
+        <p class="hero-text">Palygink svarbiausias specifikacijas ir iš karto pamatyk, kuris modelis stipresnis darbui, žaidimams ar kasdienai.</p>
+        <a class="button" href="#palyginimas">Pradėti palyginimą</a>
+      </section>
+    </header>
+
+    <main>
+      <section id="palyginimas" class="comparison container">
+        <div class="section-heading">
+          <p class="eyebrow">PALYGINIMAS</p>
+          <h2>Du kompiuteriai. Aiškus atsakymas.</h2>
+          <p>Pasirink du modelius — lentelėje žaliai pažymėsime geresnį rezultatą.</p>
+        </div>
+
+        <div class="selectors" aria-label="Kompiuterių pasirinkimas">
+          <label> Pirmas kompiuteris
+            <select id="computer-a"></select>
+          </label>
+          <span class="versus">VS</span>
+          <label> Antras kompiuteris
+            <select id="computer-b"></select>
+          </label>
+        </div>
+
+        <div id="result" class="result" aria-live="polite"></div>
+        <div id="comparison-table" class="table-wrap"></div>
+      </section>
+
+      <section class="how-it-works">
+        <div class="container">
+          <p class="eyebrow">KAIP VERTINAME</p>
+          <div class="benefits">
+            <article><span>01</span><h3>Našumas</h3><p>Procesorius ir vaizdo plokštė lemia greitį darbe bei žaidimuose.</p></article>
+            <article><span>02</span><h3>Atmintis</h3><p>Daugiau RAM ir talpesnis SSD suteikia daugiau laisvės kasdienėms užduotims.</p></article>
+            <article><span>03</span><h3>Vertė</h3><p>Lyginame kainą su galimybėmis, kad biudžetas būtų panaudotas protingai.</p></article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer><div class="container">© 2026 PC Rinkis · Kompiuterį rinkis užtikrintai.</div></footer>
+    <script src="app.js"></script>
+  </body>
+</html>
