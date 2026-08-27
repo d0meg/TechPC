@@ -1,60 +1,41 @@
 <!doctype html>
 <html lang="lt">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>TechPC | Kompiuterių palyginimas</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <header class="hero">
-      <nav class="nav container">
-        <a class="brand" href="#virsus">Tech<span>PC</span></a>
-        <a class="nav-link" href="#palyginimas">Palyginti modelius</a>
-      </nav>
-      <section id="virsus" class="container hero-content">
-        <p class="eyebrow">IŠMANUS PASIRINKIMAS</p>
-        <h1>Rask kompiuterį, kuris tinka būtent tau.</h1>
-        <p class="hero-text">Palygink svarbiausias specifikacijas ir iš karto pamatyk, kuris modelis stipresnis darbui, žaidimams ar kasdienai.</p>
-        <a class="button" href="#palyginimas">Pradėti palyginimą</a>
-      </section>
-    </header>
-
-    <main>
-      <section id="palyginimas" class="comparison container">
-        <div class="section-heading">
-          <p class="eyebrow">PALYGINIMAS</p>
-          <h2>Du kompiuteriai. Aiškus atsakymas.</h2>
-          <p>Pasirink du modelius — lentelėje žaliai pažymėsime geresnį rezultatą.</p>
-        </div>
-
-        <div class="selectors" aria-label="Kompiuterių pasirinkimas">
-          <label> Pirmas kompiuteris
-            <select id="computer-a"></select>
-          </label>
-          <span class="versus">VS</span>
-          <label> Antras kompiuteris
-            <select id="computer-b"></select>
-          </label>
-        </div>
-
-        <div id="result" class="result" aria-live="polite"></div>
-        <div id="comparison-table" class="table-wrap"></div>
-      </section>
-
-      <section class="how-it-works">
-        <div class="container">
-          <p class="eyebrow">KAIP VERTINAME</p>
-          <div class="benefits">
-            <article><span>01</span><h3>Našumas</h3><p>Procesorius ir vaizdo plokštė lemia greitį darbe bei žaidimuose.</p></article>
-            <article><span>02</span><h3>Atmintis</h3><p>Daugiau RAM ir talpesnis SSD suteikia daugiau laisvės kasdienėms užduotims.</p></article>
-            <article><span>03</span><h3>Vertė</h3><p>Lyginame kainą su galimybėmis, kad biudžetas būtų panaudotas protingai.</p></article>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer><div class="container">© 2026 PC Rinkis · Kompiuterį rinkis užtikrintai.</div></footer>
-    <script src="app.js"></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechPC | Kompiuterių palyginimas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header><div class="wrap nav"><a class="brand" href="#top">Tech<span>PC</span></a><span>Kompiuterių palyginimas</span></div></header>
+  <main id="top">
+    <section class="hero"><div class="wrap">
+      <p class="eyebrow">IŠMANUS PASIRINKIMAS</p>
+      <h1>Palygink kompiuterius iš skirtingų parduotuvių.</h1>
+      <p>Įklijuok dvi prekės nuorodas. TechPC surinks svarbiausias specifikacijas ir padės nuspręsti.</p>
+    </div></section>
+    <section class="wrap tool">
+      <div class="supported"><b>Palaikomos parduotuvės:</b><span>Topo Centras</span><span>Varle</span><span>Pigu</span><span>Skytech</span></div>
+      <form id="compare-form">
+        <label>Pirmo kompiuterio nuoroda
+          <input id="url-a" type="url" required placeholder="https://www.varle.lt/..." />
+        </label>
+        <div class="vs">VS</div>
+        <label>Antro kompiuterio nuoroda
+          <input id="url-b" type="url" required placeholder="https://www.skytech.lt/..." />
+        </label>
+        <button type="submit">Palyginti kompiuterius</button>
+      </form>
+      <p id="status" class="status" aria-live="polite">Įklijuok dvi prekių nuorodas ir spausk „Palyginti“.</p>
+      <div id="result"></div>
+    </section>
+    <section class="how"><div class="wrap"><p class="eyebrow">KAIP VERTINAME</p><div class="cards">
+      <article><strong>01</strong><h2>Našumas</h2><p>Procesorius ir vaizdo plokštė lemia spartą darbe bei žaidimuose.</p></article>
+      <article><strong>02</strong><h2>Atmintis</h2><p>RAM ir SSD talpa svarbios kelioms užduotims bei failams.</p></article>
+      <article><strong>03</strong><h2>Kaina</h2><p>Kaina parodoma greta parametrų, kad būtų lengviau įvertinti vertę.</p></article>
+    </div></div></section>
+  </main>
+  <footer><div class="wrap">© 2026 TechPC · Rinkis užtikrintai.</div></footer>
+  <script src="app.js"></script>
+</body>
 </html>
