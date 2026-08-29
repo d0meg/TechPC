@@ -1,0 +1,9 @@
+<svg width="332" height="76" viewBox="0 0 332 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="2" width="72" height="72" rx="18" fill="#101824" stroke="#8B5CFF" stroke-width="3"/>
+  <path d="M17 27H27M17 38H34M17 49H27M55 27H48M58 38H42M55 49H48" stroke="#8B5CFF" stroke-width="3" stroke-linecap="round"/>
+  <rect x="27" y="24" width="22" height="28" rx="4" fill="#8B5CFF"/>
+  <path d="M32 31H44M32 37H40M32 43H44" stroke="#101824" stroke-width="3" stroke-linecap="round"/>
+  <text x="91" y="47" fill="#F6F8FC" font-family="Arial, sans-serif" font-size="37" font-weight="800" letter-spacing="-2">Tech</text>
+  <text x="184" y="47" fill="#8B5CFF" font-family="Arial, sans-serif" font-size="37" font-weight="800" letter-spacing="-2">PC</text>
+  <text x="93" y="65" fill="#8A9AAF" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="2.4">COMPARE SMARTER</text>
+</svg>
